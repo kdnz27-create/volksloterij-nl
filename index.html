@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Volksloterij.nl</title>
+<meta name="claude:search" content="Voorbeeldwebsite voor het domein volksloterij.nl, opgezet als een nationale loterijsite met jackpot, aftelklok naar de trekking, lotnummer-checker en prijzentabel. Blauw, wit en rood met een getekend lot. Het domein staat te koop met een biedformulier.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1330);--ink:light-dark(#101a3c,#eef1fb);--blue:#1c3c94;--deep:#12286b;--red:#d62839;--gold:#f6bb2f;--soft:light-dark(#eef2fb,#141f4a);--line:light-dark(#dfe5f3,#24306a);
+--acc:var(--red);--acc-ink:#fff;--sale-bg:var(--deep);--sale-ink:#fff;--sale-card:light-dark(#fff,#0b1330);--sale-card-ink:var(--ink);--foot-bg:#0a1433;--idea-bg:var(--soft);--idea-card:var(--bg);--idea-h:light-dark(var(--blue),var(--gold))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:72px}body{margin:0;overflow-x:clip}img,svg{max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(16px,4vw);padding-right:max(16px,4vw)}
+button,input,select,textarea{font:inherit}:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.fs{background:var(--acc);color:var(--acc-ink);text-align:center;padding:8px 16px;font-weight:600;font-size:15px}.fs a{color:inherit}
+.sale{background:var(--sale-bg);color:var(--sale-ink);padding:clamp(40px,6vw,80px) 0}
+.sale .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(24px,4vw,56px);align-items:start}
+.sale h2{font-size:clamp(32px,5vw,50px);line-height:1.05;margin:0 0 16px}.sale p{max-width:60ch}
+.sale ul{padding:0;list-style:none;margin:20px 0;display:grid;gap:10px}.sale li{padding-left:22px;position:relative}.sale li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:50%;background:var(--acc)}
+.sale form{display:grid;gap:14px;background:var(--sale-card);color:var(--sale-card-ink);padding:clamp(18px,3vw,28px);border-radius:14px;box-shadow:0 20px 50px #0003}
+.sale form h3{margin:0;font-size:22px}.sale label{display:grid;gap:5px;font-size:14px;font-weight:600}
+.sale input,.sale textarea{font-size:16px;padding:11px 12px;border:1px solid #8886;border-radius:8px;background:#fff;color:#111;min-height:44px;width:100%}
+.sale .row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:14px}
+.sale button{min-height:48px;border:0;border-radius:8px;background:var(--acc);color:var(--acc-ink);font-weight:700;font-size:16px;cursor:pointer;padding:0 18px}
+#bout{border-radius:10px;padding:14px;background:#8881;font-size:15px}#bout a{color:inherit;font-weight:700}#bout button{min-height:40px;margin-top:8px}
+.ideas{background:var(--idea-bg,var(--bg));color:var(--idea-ink,var(--ink));padding:clamp(40px,6vw,72px) 0}.ideas h2{font-size:clamp(30px,4.5vw,44px);line-height:1.05;margin:0 0 10px}.ilead{margin:0 0 24px;max-width:60ch;opacity:.85}
+.igrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}.igrid article{background:var(--idea-card,#8881);border-radius:14px;padding:20px}.igrid h3{margin:0 0 6px;font-size:19px;color:var(--idea-h,inherit)}.igrid p{margin:0;font-size:15.5px}
+.foot{background:var(--foot-bg,#111);color:var(--foot-ink,#ddd);padding:28px 0;font-size:14px}.foot p{margin:6px 0}.foot b{font-size:15px}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif}
+h1,h2,h3{font-weight:800}
+header{background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:68px;flex-wrap:wrap}
+.logo b{font:inherit}.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:24px;color:var(--ink);text-decoration:none;letter-spacing:-.02em}
+.logo span{color:var(--red)}
+nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}nav a{color:var(--ink);text-decoration:none;font-weight:600;padding:10px 12px;border-radius:8px}nav a:hover{background:var(--soft)}
+nav a.cta{background:var(--red);color:#fff}
+.hero{background:var(--blue);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:24px;align-items:center;padding-top:clamp(32px,5vw,64px);padding-bottom:clamp(32px,5vw,64px)}
+.kick{font-weight:600;opacity:.9;margin:0}
+.jack{font-size:clamp(52px,9vw,104px);line-height:1;color:var(--gold);font-weight:800;margin:8px 0 4px;letter-spacing:-.03em}
+.hero h1{font-size:clamp(28px,3.4vw,40px);line-height:1.05;margin:0 0 20px}
+.cd{display:flex;gap:10px;margin:0 0 24px;flex-wrap:wrap}.cd div{background:#ffffff1f;border-radius:10px;padding:8px 12px;text-align:center;min-width:68px}.cd b{display:block;font-size:28px;line-height:1.1}.cd small{font-size:13px;opacity:.85}
+.btns{display:flex;gap:10px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:999px;font-weight:700;text-decoration:none}
+.b1{background:var(--gold);color:#101a3c}.b2{border:2px solid #fff;color:#fff}
+.note{font-size:13px;opacity:.75;margin-top:14px}
+section.band{padding:clamp(40px,6vw,72px) 0}
+section h2{font-size:clamp(30px,4.5vw,44px);line-height:1.05;margin:0 0 10px}
+.lead{margin:0 0 28px;max-width:60ch}
+.offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.offer{border:2px solid var(--line);border-radius:16px;padding:22px;display:grid;gap:6px;background:var(--bg)}
+.offer.hot{border-color:var(--red);box-shadow:0 0 0 4px #d6283922}
+.offer h3{margin:0;font-size:22px}.offer .pr{font-size:36px;font-weight:800;color:var(--blue)}:root[data-theme=dark] .offer .pr{color:var(--gold)}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .offer .pr{color:var(--gold)}}
+.offer p{margin:0}.tag{justify-self:start;background:var(--red);color:#fff;border-radius:999px;font-size:13px;font-weight:700;padding:3px 10px}
+.check{background:var(--soft)}
+.ck{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:32px;align-items:start}
+.form{display:flex;gap:10px;flex-wrap:wrap}.form input{flex:1 1 200px;font-size:20px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:12px 14px;border:2px solid var(--blue);border-radius:10px;min-height:52px;background:var(--bg);color:var(--ink)}
+.form button{min-height:52px;padding:0 22px;border:0;border-radius:10px;background:var(--red);color:#fff;font-weight:800;font-size:17px;cursor:pointer}
+#res{margin-top:14px;font-size:18px;font-weight:600;min-height:28px}
+.prizes{background:var(--bg);border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.prz{display:grid;grid-template-columns:1fr auto;gap:12px;padding:13px 18px;border-top:1px solid var(--line);align-items:center}.prz:first-child{border-top:0}
+.prz b{font-size:18px}.prz code{font:700 16px/1 Archivo,sans-serif;letter-spacing:.06em;background:var(--soft);padding:6px 9px;border-radius:6px}
+.prz.top{background:var(--blue);color:#fff}.prz.top code{background:var(--gold);color:#101a3c}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:0;counter-reset:s}
+.step{padding:22px;border-left:4px solid var(--blue)}.step h3{margin:0 0 6px;font-size:20px}.step p{margin:0}
+</style></head><body>
+<div class="fs"><b>volksloterij.nl</b> is te koop · <a href="#te-koop">Doe een bod</a></div>
+<header><div class="wrap">
+<a class="logo" href="#"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="8" width="36" height="24" rx="5" fill="#1c3c94"/><circle cx="2" cy="20" r="4" fill="var(--bg)"/><circle cx="38" cy="20" r="4" fill="var(--bg)"/><path d="M20 12l2.4 5 5.4.6-4 3.7 1.1 5.3L20 24l-4.9 2.6 1.1-5.3-4-3.7 5.4-.6z" fill="#f6bb2f"/></svg><b>Volks<span>loterij</span></b></a>
+<nav><a href="#spelen">Spelen</a><a href="#uitslag">Uitslagen</a><a href="#hoe">Hoe werkt het</a><a class="cta" href="#te-koop">Te koop</a></nav>
+</div></header>
+<section class="hero"><div class="wrap">
+<div>
+<p class="kick" id="drawday">Trekking vrijdag om 20:00</p>
+<div class="jack">€ 7,5 miljoen</div>
+<h1>De loterij van heel Nederland</h1>
+<div class="cd" id="cd"><div><b id="cdd">0</b><small>dagen</small></div><div><b id="cdh">0</b><small>uur</small></div><div><b id="cdm">0</b><small>min</small></div><div><b id="cds">0</b><small>sec</small></div></div>
+<div class="btns"><a class="btn b1" href="#uitslag">Check je lot</a><a class="btn b2" href="#te-koop">Koop dit domein</a></div>
+<p class="note">Voorbeeldbedragen. Op deze site worden geen loten verkocht.</p>
+</div>
+<svg viewBox="0 0 560 340" role="img" aria-label="Twee loten van de Volksloterij">
+<ellipse cx="290" cy="318" rx="220" ry="14" fill="#0b1f5c" opacity=".45"/>
+<g transform="rotate(8 300 170)"><rect x="110" y="60" width="380" height="200" rx="16" fill="#9fb3ea"/><rect x="110" y="60" width="380" height="200" rx="16" fill="url(#gb)"/></g>
+<g transform="rotate(-6 280 180)">
+<rect x="70" y="80" width="420" height="210" rx="16" fill="#fff"/>
+<path d="M70 96a16 16 0 0 1 16-16h86v210H86a16 16 0 0 1-16-16z" fill="#d62839"/>
+<path d="M70 96a16 16 0 0 1 16-16h86v40H70z" fill="#b51f2f"/>
+<circle cx="172" cy="80" r="10" fill="#1c3c94"/><circle cx="172" cy="290" r="10" fill="#1c3c94"/>
+<line x1="172" y1="96" x2="172" y2="276" stroke="#1c3c94" stroke-width="3" stroke-dasharray="6 7"/>
+<text x="121" y="230" transform="rotate(-90 121 185)" fill="#fff" font-family="Archivo" font-weight="800" font-size="34" text-anchor="middle">LOT</text>
+<text x="196" y="126" fill="#1c3c94" font-family="Archivo" font-weight="800" font-size="22">Volksloterij</text>
+<text x="196" y="148" fill="#5a6ba3" font-family="Archivo" font-size="14">Trekking vrijdag · 1 lot</text>
+<rect x="196" y="164" width="270" height="62" rx="10" fill="#eef2fb"/>
+<text x="331" y="207" fill="#101a3c" font-family="Archivo" font-weight="800" font-size="34" text-anchor="middle" letter-spacing="3">KX 731 054</text>
+<g fill="#101a3c">
+<rect x="196" y="242" width="3" height="30"/><rect x="202" y="242" width="6" height="30"/><rect x="212" y="242" width="2" height="30"/><rect x="218" y="242" width="5" height="30"/><rect x="227" y="242" width="2" height="30"/><rect x="233" y="242" width="7" height="30"/><rect x="244" y="242" width="3" height="30"/><rect x="250" y="242" width="2" height="30"/><rect x="256" y="242" width="6" height="30"/><rect x="266" y="242" width="3" height="30"/><rect x="273" y="242" width="2" height="30"/><rect x="279" y="242" width="5" height="30"/>
+</g>
+<circle cx="440" cy="256" r="24" fill="#f6bb2f"/><path d="M440 241l3.8 8 8.7 1-6.5 6 1.8 8.6-7.8-4.3-7.8 4.3 1.8-8.6-6.5-6 8.7-1z" fill="#fff"/>
+</g>
+<defs><linearGradient id="gb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c7d4f6"/><stop offset="1" stop-color="#7f97de"/></linearGradient></defs>
+</svg>
+</div></section>
+
+<section class="band" id="spelen"><div class="wrap">
+<h2>Kies hoe je meespeelt</h2>
+<p class="lead">Zo zou het aanbod eruit kunnen zien. Voorbeeldprijzen.</p>
+<div class="offers">
+<div class="offer"><h3>Los lot</h3><div class="pr">€ 15</div><p>Eén lot voor de eerstvolgende trekking.</p></div>
+<div class="offer hot"><span class="tag">Meest gekozen</span><h3>Maandlot</h3><div class="pr">€ 15 p/m</div><p>Elke maand automatisch mee, opzegbaar wanneer je wilt.</p></div>
+<div class="offer"><h3>Vijf loten</h3><div class="pr">€ 70</div><p>Vijf kansen in één trekking, met één nummer op elk lot.</p></div>
+</div></div></section>
+
+<section class="band check" id="uitslag"><div class="wrap ck">
+<div><h2>Check je lotnummer</h2>
+<p class="lead">Vul een lotnummer in en zie direct of er een prijs op valt. Probeer bijvoorbeeld KX731054 of een nummer dat eindigt op 41.</p>
+<form class="form" id="ckf"><label for="lotnr" style="position:absolute;left:-9999px">Lotnummer</label><input id="lotnr" placeholder="KX731054" maxlength="10" autocomplete="off"><button>Check</button></form>
+<div id="res" aria-live="polite"></div></div>
+<div><div class="prizes" id="prz"></div><p class="note" style="opacity:.7">Voorbeelduitslag van de laatste trekking.</p></div>
+</div></section>
+
+<section class="band" id="hoe"><div class="wrap">
+<h2>Hoe werkt het</h2>
+<div class="steps">
+<div class="step"><h3>Kies je lot</h3><p>Los, per maand of meerdere tegelijk. Je krijgt meteen je lotnummer.</p></div>
+<div class="step"><h3>Trekking op vrijdag</h3><p>Elke vrijdagavond om 20:00 worden de winnende nummers getrokken.</p></div>
+<div class="step"><h3>Check en win</h3><p>Prijzen worden automatisch uitgekeerd. Met de checker zie je het meteen.</p></div>
+</div></div></section>
+<section class="ideas" id="ideeen"><div class="wrap"><h2>Wat kun je met volksloterij.nl?</h2><p class="ilead">Een paar ideeën voor de nieuwe eigenaar. De naam is direct bruikbaar en makkelijk te onthouden.</p><div class="igrid"><article><h3>Goede-doelenloterij</h3><p>Een landelijke loterij waarbij de opbrengst naar buurthuizen, sportclubs en zorg gaat.</p></article><article><h3>Loterijvergunning-aanvraag</h3><p>Een sterke merknaam voor een partij die een vergunning bij de Kansspelautoriteit wil aanvragen.</p></article><article><h3>Uitslagen- en nieuwsportal</h3><p>Een informatiesite over alle Nederlandse loterijen, trekkingen en prijzen, gefinancierd met affiliatelinks.</p></article><article><h3>Merkbescherming</h3><p>Voor een bestaande loterij die deze naam liever niet bij een concurrent ziet.</p></article></div></div></section><section class="sale" id="te-koop"><div class="wrap"><div>
+<h2>volksloterij.nl is te koop</h2>
+<p>Deze site laat zien wat je met deze naam kunt bouwen. De eigenaar verkoopt het domein, en deze startsite kan er op verzoek bij.</p>
+<ul><li>Domein: <b>volksloterij.nl</b></li><li>Overdracht via een escrowdienst is mogelijk</li><li>Prijs op aanvraag, serieuze biedingen zijn welkom</li></ul>
+<p>Liever direct mailen? <b class="mailtxt">verkoop@totohub.nl</b></p></div>
+<form id="bidform"><h3>Doe een bod</h3>
+<div class="row2"><label for="bn">Naam<input id="bn" name="bn" required autocomplete="name"></label>
+<label for="bm">E-mail<input id="bm" name="bm" type="email" required autocomplete="email"></label></div>
+<label for="bb">Je bod in euro<input id="bb" name="bb" inputmode="numeric" placeholder="bijv. 5000"></label>
+<label for="bt">Bericht<textarea id="bt" name="bt" rows="3" placeholder="Waar wil je de naam voor gebruiken?"></textarea></label>
+<button type="submit">Bod klaarzetten</button>
+<div id="bout" hidden></div></form></div></section>
+<footer class="foot"><div class="wrap"><p><b>Wat kost gokken? Stop op tijd. 18+</b></p><p>Demonstratiesite: hier worden geen loten verkocht en geen weddenschappen aangenomen. Alle bedragen, wedstrijden en uitslagen zijn voorbeelden. volksloterij.nl is niet verbonden met een bestaande loterij of kansspelaanbieder.</p><p>© 2026 volksloterij.nl · <a href="#te-koop" style="color:inherit">Dit domein is te koop</a></p></div></footer>
+<script>{
+const P=[['Jackpot','KX731054','€ 7.500.000'],['Hoofdprijs','BR208113','€ 1.000.000'],['Tweede prijs','LM550672','€ 100.000'],['Derde prijs','TD913420','€ 25.000'],['Eindcijfers','··· ·· 41','€ 15']];
+const fmt=n=>n.length===8?n.slice(0,2)+' '+n.slice(2,5)+' '+n.slice(5):n;
+document.getElementById('prz').innerHTML=P.map((p,i)=>`<div class="prz${i?'':' top'}"><div><b>${p[2]}</b><br><small>${p[0]}</small></div><code>${fmt(p[1])}</code></div>`).join('');
+const r=document.getElementById('res');
+document.getElementById('ckf').addEventListener('submit',e=>{e.preventDefault();const v=document.getElementById('lotnr').value.toUpperCase().replace(/\s/g,'');
+if(!/^[A-Z]{2}\d{6}$/.test(v)){r.textContent='Een lotnummer is twee letters en zes cijfers, zoals KX731054.';return}
+const hit=P.find(p=>p[1]===v);r.textContent=hit?`Gefeliciteerd! ${hit[0]}: ${hit[2]}`:v.endsWith('41')?'Je eindcijfers vallen in de prijzen: € 15, je lot terug.':'Helaas, geen prijs deze keer.'});
+const nx=()=>{const n=new Date(),d=new Date(n);d.setHours(20,0,0,0);d.setDate(d.getDate()+((5-d.getDay()+7)%7));if(d<=n)d.setDate(d.getDate()+7);return d};
+let T=nx();document.getElementById('drawday').textContent='Trekking vrijdag '+T.toLocaleDateString('nl-NL',{day:'numeric',month:'long'})+' om 20:00';
+const tick=()=>{let s=Math.max(0,Math.floor((T-new Date())/1000));const set=(i,v)=>document.getElementById(i).textContent=v;set('cdd',Math.floor(s/86400));set('cdh',Math.floor(s%86400/3600));set('cdm',Math.floor(s%3600/60));set('cds',s%60)};
+tick();setInterval(tick,1000);
+}</script>
+<script>{const MAIL="verkoop@totohub.nl",DOM="volksloterij.nl",f=document.getElementById('bidform'),o=document.getElementById('bout');
+f.addEventListener('submit',e=>{e.preventDefault();const g=i=>document.getElementById(i).value.trim();
+const body='Naam: '+g('bn')+'\nE-mail: '+g('bm')+'\nBod: € '+g('bb')+'\n\n'+g('bt');
+const url='mailto:'+MAIL+'?subject='+encodeURIComponent('Bod op '+DOM)+'&body='+encodeURIComponent(body);
+o.hidden=false;o.textContent='';const p=document.createElement('p');p.style.margin='0';p.append('Je bod staat klaar, maar is nog niet verstuurd. ');
+const a=document.createElement('a');a.href=url;a.textContent='Open in je mailprogramma';p.append(a,' of stuur het zelf naar '+MAIL+'.');
+const c=document.createElement('button');c.type='button';c.textContent='Kopieer bericht';c.onclick=()=>{navigator.clipboard.writeText(body).then(()=>c.textContent='Gekopieerd',()=>c.textContent='Kopiëren lukte niet')};o.append(p,c)})}</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>
